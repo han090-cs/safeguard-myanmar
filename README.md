@@ -1,4 +1,6 @@
-# Myanmar Weather
+# မှီခိုရာ — SafeGuard Myanmar
+
+**Live site:** https://safeguard-myanmar.vercel.app
 
 **Release version:** see `VERSION` (single source of truth) — production hardening release focused on reliability, strict CSP, production CORS, visual consistency, PWA update handling, accessibility, and regression testing.
 
@@ -28,6 +30,16 @@ A bilingual, mobile-first Myanmar weather and early-warning platform focused on 
 - 🔔 Optional browser notifications; permission is never requested automatically
 - 🇲🇲 Burmese-first UI with English support
 - ♿ Reduced-motion and accessibility-friendly interaction patterns
+
+## Lab safety rules
+
+A wrong name can cost a grower, so the Lab is deliberately careful:
+
+- The photo check covers only rice, potato and cucurbits (cucumber, gourds). Other crops use the sign checklist only.
+- Results are "most likely possibilities", never a definite diagnosis.
+- Below 0.70 confidence the photo check abstains — it says "not sure" and lists possibilities to check against the guide instead of naming one answer.
+- Potato is never shown as a definite answer; its results are possibilities only.
+- No pesticide names or doses are given anywhere in the Lab.
 
 ## Data architecture
 
@@ -166,7 +178,7 @@ See `docs/ARCHITECTURE.md`, `docs/UX_SYSTEM.md`, and `docs/DATA_SOURCES.md`.
 The repository regression suite covers provider fallback/stale-cache behavior, location resolution, official alert matching, security headers, schema metadata and health status.
 
 ```text
-18 passed
+268 passed
 ```
 
 The v6.7 weather endpoint also collapses concurrent refreshes for the same rounded coordinate, so several dashboard panels reconnecting at once share one upstream refresh instead of multiplying provider requests.
