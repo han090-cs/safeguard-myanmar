@@ -70,7 +70,6 @@ import { mountAboutView } from "./lazy_views.js";
         ["ECMWF (IFS HRES model)","https://www.ecmwf.int","forecast model"],
         ["Copernicus Climate Change Service (ERA5)","https://climate.copernicus.eu","Contains modified Copernicus Climate Change Service information"],
         ["NOAA Climate Prediction Center","https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml","ENSO status"],
-        ["WMO, India Meteorological Department RCC Pune, RIMES, UK Met Office (SASCOF-34)","http://rcc.imdpune.gov.in/","2026 monsoon outlook"],
         ["World Bank Climate Knowledge Portal","https://climateknowledgeportal.worldbank.org","climate history"],
         ["Meteoblue","https://www.meteoblue.com","simulation data"]]],
       ["တရားဝင်နဲ့ ရေကြီးမှု","Official and floods",[
