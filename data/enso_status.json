@@ -12,15 +12,6 @@
   "dmh_url": "https://www.moezala.gov.mm/",
   "historic_chance_ond": "25%",
   "historic_note": "Chance that Nov 2026-Jan 2027 exceeds every El Nino since 1950 (3-month RONI of +2.5C or more), 1 in 4 per NOAA CPC 10 Dec 2026; was 83% for Oct-Dec in the October statement",
-  "sascof": {
-    "session": "SASCOF-34",
-    "date": "2026-04-28",
-    "season": "2026 JJAS",
-    "expired": true,
-    "summary": "Below-normal monsoon rainfall most likely over most of South Asia; above-normal min/max temperatures; El Nino expected, positive IOD later.",
-    "source": "WMO/IMD/RIMES SASCOF-34 consensus statement, Male",
-    "note": "Seasonal forecast, not an official Myanmar (DMH) warning; the season ended 2026-09-30."
-  },
   "strong_chance": "greater than 81%",
   "strong_through": "2027-01/03",
   "warning_system_name": "El Niño Warning System",
